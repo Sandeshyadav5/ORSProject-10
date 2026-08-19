@@ -1,0 +1,11 @@
+1784625960147	Move package
+1784626851687	Rename package 'com.rays.autowired'
+1784626856981	Delete element
+1784627002238	Rename type 'TestUser'
+1784627709643	Copy compilation unit
+1784627781930	Delete element
+1784628143864	Copy compilation units
+1784628163913	Rename type 'TestByName'
+1784628181349	Rename type 'UserDaoImpl'
+1784628190367	Rename type 'UserDaoInt'
+1784628200782	Rename type 'UserService'
